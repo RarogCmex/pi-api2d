@@ -1,0 +1,39 @@
+{
+  "name": "pi-api2d",
+  "version": "0.1.0",
+  "description": "API2D.com multi-model provider for pi — OpenAI/Gemini/Grok on /v1/chat/completions and Claude on /claude/v1/messages, Points (P) billing awareness, /login with zero-inference credit_grants validation, live /v1/models discovery overlay, and readable auth/points/overflow errors.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "pi-coding-agent",
+    "api2d",
+    "openai-compat",
+    "anthropic-messages"
+  ],
+  "scripts": {
+    "link-pi": "node scripts/link-pi.mjs",
+    "test": "node --test --import ./test/no-network.ts 'test/*.test.ts'",
+    "typecheck": "tsc -p tsconfig.json",
+    "check": "npm run typecheck && npm test",
+    "live": "node live/check.ts"
+  },
+  "pi": {
+    "extensions": [
+      "./index.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "peerDependenciesMeta": {
+    "@earendil-works/pi-coding-agent": {
+      "optional": true
+    }
+  }
+}

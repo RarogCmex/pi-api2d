@@ -1,1 +1,4 @@
 secret.env
+node_modules/
+dist/
+*.log
