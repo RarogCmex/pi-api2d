@@ -1,13 +1,20 @@
 {
-  "name": "pi-api2d",
+  "name": "@rarogcmex/pi-api2d",
   "version": "0.1.0",
   "description": "API2D.com multi-model provider for pi — OpenAI/Gemini/Grok on /v1/chat/completions and Claude on /claude/v1/messages, Points (P) billing awareness, /login with zero-inference credit_grants validation, live /v1/models discovery overlay, and readable auth/points/overflow errors.",
   "type": "module",
-  "private": true,
   "license": "MIT",
   "engines": {
     "node": ">=22.19.0"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RarogCmex/pi-api2d.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RarogCmex/pi-api2d/issues"
+  },
+  "homepage": "https://github.com/RarogCmex/pi-api2d#readme",
   "keywords": [
     "pi-package",
     "pi-extension",
@@ -35,5 +42,8 @@
     "@earendil-works/pi-coding-agent": {
       "optional": true
     }
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

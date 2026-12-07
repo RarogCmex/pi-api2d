@@ -4,13 +4,10 @@
 
 ## Installation & Setup
 
-Load the extension directly in `pi`:
-
 ```bash
-pi -e /path/to/pi-api2d
+pi install git:github.com/RarogCmex/pi-api2d@main
+# or from a checkout:  pi -e ./index.ts
 ```
-
-Or add the path to `~/.pi/agent/settings.json` under `extensions`.
 
 ### Authentication
 
