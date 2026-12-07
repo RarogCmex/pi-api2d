@@ -1,6 +1,6 @@
 {
   "name": "@rarogcmex/pi-api2d",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "API2D.com multi-model provider for pi — OpenAI/Gemini/Grok on /v1/chat/completions and Claude on /claude/v1/messages, Points (P) billing awareness, /login with zero-inference credit_grants validation, live /v1/models discovery overlay, and readable auth/points/overflow errors.",
   "type": "module",
   "license": "MIT",
